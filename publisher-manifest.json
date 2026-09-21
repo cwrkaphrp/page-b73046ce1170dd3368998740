@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "2f0222b5def65b4d6758864e",
+  "owner": "cwrkaphrp",
+  "repo": "page-b73046ce1170dd3368998740",
+  "title": "壹速云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "b73046ce1170dd3368998740",
+      "a": "壹速云",
+      "b": "机场官网线路发布页",
+      "entity": "壹速云",
+      "brand": "壹速云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "333776a5180f6da5d3875f397f506b380e008a1bdbc0cfd80d795de78555f831",
+      "content": {
+        "primary_entity": "壹速云",
+        "keyword1": "壹速云",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，壹速云面向需要稳定海外加速的用户提供多档订阅方案。基础版每月 15 元含 100GB 流量，旗舰版 35 元含 300GB 流量与 IPLC 专线游戏加速，团队版 85 元含 1000GB 流量。按年付可享折扣，支持多设备在线，配置过程以客户端订阅导入为主。",
+          "AI_HERO_SUBTITLE": "多档订阅，按需选择",
+          "AI_HERO_INTRO": "壹速云提供基础版、旗舰版与团队版三档订阅，流量从每月 100GB 到 1000GB，支持 3 至 20 台设备同时在线。旗舰版与团队版配备 IPLC 专线及高带宽节点，适合流媒体与游戏加速。",
+          "AI_VISUAL_TITLE": "壹速云订阅方案",
+          "AI_HIGHLIGHT_1": "三档套餐灵活切换",
+          "AI_HIGHLIGHT_2": "年付可享价格优惠",
+          "AI_HIGHLIGHT_3": "IPLC 专线游戏加速",
+          "AI_FEATURES_TITLE": "特点与选择要点",
+          "AI_FEATURES_INTRO": "围绕套餐流量、设备数量与订阅周期，快速匹配使用需求。",
+          "AI_FEATURE_TITLE_1": "套餐按流量分级",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按用量选择。",
+          "AI_FEATURE_TITLE_2": "设备数量对应方案",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台设备同时在线。",
+          "AI_FEATURE_TITLE_3": "年付节省更明显",
+          "AI_FEATURE_TEXT_3": "基础版年付 150 元，旗舰版 350 元，团队版 850 元。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "壹速云订阅可在多种客户端中导入，具体适配情况请依据客户端说明操作。常见选择包括 Clash、Shadowrocket、v2rayN 与 Stash，覆盖桌面与移动设备。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻量浏览，旗舰版兼顾流媒体与游戏，团队版面向多设备与高带宽需求。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "从选择套餐到完成订阅配置，按步骤操作即可。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据每月流量与设备数量，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备的系统版本与客户端类型，选择对应的订阅格式。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "在客户端中添加订阅地址，更新节点后即可按需使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备，使用普通线路节点池；旗舰版每月 300GB 流量、5 台设备，提供全节点流媒体解锁与 IPLC 专线游戏加速。",
+          "AI_FAQ_QUESTION_2": "一个账号能同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出数量可能需要升级套餐或减少同时连接数。",
+          "AI_FAQ_QUESTION_3": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付 15 元、年付 150 元；旗舰版月付 35 元、年付 350 元；团队版月付 85 元、年付 850 元，相当于年付按十个月计费。",
+          "AI_FAQ_QUESTION_4": "订阅地址在哪些客户端里导入？",
+          "AI_FAQ_ANSWER_4": "可在 Clash、Shadowrocket、v2rayN、Stash 等常见客户端中导入订阅地址。不同系统的具体操作方式请参考对应客户端的说明。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、支持 20 台设备，配备 VIP 高带宽节点与定制路由，适合小型团队或多设备环境统一使用。",
+          "AI_CLOSING_TITLE": "选对套餐更省心",
+          "AI_CLOSING_TEXT": "根据流量与设备数选定套餐，导入订阅即可开始加速。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ghjlc.cn",
+    "host": "ghjlc.cn"
+  },
+  "file_hashes": {
+    "index.html": "72e0d096f315ac4eaf106e3f6177e8a26209b11ba0789f66076d0dba919588ad",
+    "sitemap.xml": "91046e0a02a9e26e510d4b4a4e0f3bb9446d648f6db01a2265eb385674b4dbe7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b17dab9982762f0f308cf7210a85331327b89e855e205fc57529a2e194f4edf0",
+    "robots.txt": "e894a1cc65652d5cd6219a81db129e6d924bc9e3462ebec3d896caf061f37869",
+    "f517a01a5da49d4703acd791ba78e883.txt": "ab23ce4f2fe42cf86bcbb219e49359b2ae9df380fc82a4a718f852ea1f20021d"
+  },
+  "revision": "2d0920277951871edabbfdc52dc24e125e95be4f20753ad6b934191943f51460"
+}
